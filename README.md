@@ -117,3 +117,4 @@ not Next.js config:
 
 When assembled by the App Builder, these are configured for you (logo upload, color,
 font, and app name are injected at deploy time).
+git reset --soft HEAD~1
